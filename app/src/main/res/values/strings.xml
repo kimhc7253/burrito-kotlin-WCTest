@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">WCTest</string>
+    <string name="connect_wallet">지갑연결</string>
+</resources>
